@@ -1,0 +1,8 @@
+{
+  "manager_url": "http://192.168.153.136:8000/ingest",
+  "api_key": "supersecretkey",
+  "interval_seconds": 20,
+  "journal_services": ["ssh", "cron"],
+  "watch_services": ["ssh", "cron"],
+  "watch_directory": "/tmp/siem_watch"
+}
